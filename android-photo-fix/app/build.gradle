@@ -11,8 +11,8 @@ android {
         applicationId 'com.otg.kidsreward'
         minSdk 24
         targetSdk 35
-        versionCode 9
-        versionName '4.3-photo-fix'
+        versionCode 10
+        versionName '4.4-parent-stars'
     }
 
     signingConfigs {
