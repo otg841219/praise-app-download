@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1098901145821",
+    "firebase_url": "https://our-home-praise-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "our-home-praise",
+    "storage_bucket": "our-home-praise.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098901145821:android:c0795a9fe88031e520b334",
+        "android_client_info": {
+          "package_name": "com.otg.kidsreward"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDi56Ff_0WFTVV63RP6boBsTEzWBllGzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
